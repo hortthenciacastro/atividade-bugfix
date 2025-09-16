@@ -3,9 +3,10 @@ function calcularMedia() {
   const n2 = document.getElementById("nota2").value;
   const n3 = document.getElementById("nota3").value;
 
-  // BUG 1: Não verifica se os campos estão vazios
-
-  const media = (n1 + n2 + n3) / 3; // BUG 2: concatenação de strings, não números
+if (!n1 || !n2 || !n3) {
+  alert("Preencha todas as notas!");
+  return;
+}
 
   let resultado = "";
 
