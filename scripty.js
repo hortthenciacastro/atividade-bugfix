@@ -4,8 +4,7 @@ function calcularMedia() {
   const n3 = document.getElementById("nota3").value;
 
   // BUG 1: Não verifica se os campos estão vazios
-
-  const media = (n1 + n2 + n3) / 3; // BUG 2: concatenação de strings, não números
+const media = (parseFloat(n1) + parseFloat(n2) + parseFloat(n3)) / 3;
 
   let resultado = "";
 
